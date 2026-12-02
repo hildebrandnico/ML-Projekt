@@ -1,0 +1,21 @@
+# Data (too large for git, see README)
+data/
+*.npy
+*.npz
+
+# Trained model weights
+*.pt
+*.pth
+
+# Local working notebooks
+Plancton.ipynb
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
